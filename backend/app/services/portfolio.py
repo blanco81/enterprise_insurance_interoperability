@@ -1,7 +1,8 @@
 from app.domain.entities.portfolio import ClientCompany
 from app.domain.tenant import TenantContext
-from app.ports.portfolio_repository import PortfolioRepository
 from app.ports.knowledge_graph import KnowledgeGraph
+from app.ports.portfolio_repository import PortfolioRepository
+
 
 class PortfolioService:
     def __init__(self, repository: PortfolioRepository, graph: KnowledgeGraph) -> None:

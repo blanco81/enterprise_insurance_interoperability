@@ -1,5 +1,7 @@
 """Contexto organizacional. La identidad se inyecta desde el backend."""
+
 from dataclasses import dataclass
+
 
 @dataclass(frozen=True, slots=True)
 class TenantContext:

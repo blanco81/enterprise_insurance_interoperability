@@ -1,5 +1,7 @@
 """Punto de entrada del worker Celery del monolito."""
+
 from celery import Celery
+
 from app.config import get_settings
 from app.observability import instrument_celery
 
